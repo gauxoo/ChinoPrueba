@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="MirameTV.TV" tvg-logo="https://graph.facebook.com/mirametvcom/picture?width=200&height=200" group-title="Canarias" tvg-name="Mírame TV",Mírame TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live
-#EXTINF:-1 group-title="Astra Abanqueiro",M+ LALIGA TV HD
-http://192.168.1.131:81/4313_0_10818_22000_0_1_167_120_1038_167_17.ts
-#EXTINF:-1 group-title="Astra Abanqueiro",DAZN LALIGA HD
-http://192.168.1.131:81/4245_0_10907_22000_0_1_163_101_1027_163_17.ts
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/aljoamyvisual/picture?width=200&height=200" group-title="Canarias" tvg-name="NORTEvisión",NORTEvisión
 http://amaru.dyndns.org:8870/0.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/288850935035196/picture?width=200&height=200" group-title="Canarias" tvg-name="Lancelot TV",Lancelot TV
@@ -535,10 +531,18 @@ http://xstr.cyou/live/AngelCarrillo/q2J7ARSSR3C9/c35fa300-0aa7-4016-8fb5-f7ddbda
 http://xstr.cyou/live/AngelCarrillo/q2J7ARSSR3C9/5fa84a71-2d96-44d1-9dae-f7f3a5540ddc.m3u
 #EXTINF:-1 tvg-id="" tvg-name="4R**|**Gran**Hermano**Camara**3" tvg-logo="https://yt3.googleusercontent.com/o-WQeVTqsqCVHZ-x1FOX7WlbBdJckReo3dKJJNFy5wyxS8PxeY6ryEteLtZo6v9QNoSq_L25Cf8=s900-c-k-c0x00ffffff-no-rj" group-title="GRAN ⒽERMANO⬇️",4R**|**Gran**Hermano**Camara**3
 http://xstr.cyou/live/AngelCarrillo/q2J7ARSSR3C9/fd45d57a-7a2b-4846-a75f-b2a5fae0638a.m3u
-#EXTINF:-1 tvg-id="" tvg-name="4R**|**Gran**Hermano**Camara**2" tvg-logo="https://yt3.googleusercontent.com/o-WQeVTqsqCVHZ-x1FOX7WlbBdJckReo3dKJJNFy5wyxS8PxeY6ryEteLtZo6v9QNoSq_L25Cf8=s900-c-k-c0x00ffffff-no-rj" group-title="GRAN ⒽERMANO⬇️",4R**|**Gran**Hermano**Camara**2
-http://xstr.cyou/live/AngelCarrillo/q2J7ARSSR3C9/97ada43b-0bf7-44a6-a05d-ca8324baddfe.m3u
-#EXTINF:-1 tvg-id="" tvg-name="4R**|**Gran**Hermano**Camara**1" tvg-logo="https://yt3.googleusercontent.com/o-WQeVTqsqCVHZ-x1FOX7WlbBdJckReo3dKJJNFy5wyxS8PxeY6ryEteLtZo6v9QNoSq_L25Cf8=s900-c-k-c0x00ffffff-no-rj" group-title="GRAN ⒽERMANO⬇️",4R**|**Gran**Hermano**Camara**1
-http://xstr.cyou/live/AngelCarrillo/q2J7ARSSR3C9/bebe07ab-67ef-4a8b-8865-73904d5b3f06.m3u
+#EXTINF:-1,ALB: BIG BROTHER KOSOVA 1
+http://31.43.191.125:8080/vip1441765825256/8658c7326eab/158205
+#EXTINF:-1,ALB: BIG BROTHER KOSOVA 2
+http://31.43.191.125:8080/vip1441765825256/8658c7326eab/158206
+#EXTINF:-1,SRB: ELITA8 LIVE 1
+http://31.43.191.125:8080/vip1441765825256/8658c7326eab/144626
+#EXTINF:-1,SRB: ELITA8 LIVE 2
+http://31.43.191.125:8080/vip1441765825256/8658c7326eab/144627
+#EXTINF:-1,SRB: ELITA8 LIVE 3
+http://31.43.191.125:8080/vip1441765825256/8658c7326eab/144628
+#EXTINF:-1,SRB: ELITA8 LIVE 4
+http://31.43.191.125:8080/vip1441765825256/8658c7326eab/144629
 
 
 
